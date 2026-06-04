@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joyeux Anniversaire 17 ans</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  width:100%;
+  height:100vh;
+  background: url("fond.jpg") no-repeat center center fixed;
+  background-size: cover;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+/* voile sombre */
+.overlay{
+  position:absolute;
+  inset:0;
+  background: rgba(0,0,0,0.45);
+}
+
+/* contenu */
+.content{
+  position:relative;
+  text-align:center;
+  padding:30px;
+  z-index:1;
+}
+
+/* titre */
+.title{
+  font-size:2.8em;
+  color:#fff;
+  margin-bottom:15px;
+  text-shadow:0 0 15px rgba(0,0,0,0.7);
+}
+
+/* nom doré */
+.gold{
+  font-size:3.2em;
+  font-weight:bold;
+  background: linear-gradient(
+    45deg,
+    #FFD700,
+    #FFF1A8,
+    #E6B800,
+    #FFD700
+  );
+  background-size:300%;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  animation: shine 4s infinite linear;
+  text-shadow: 0 0 20px rgba(255,215,0,0.6);
+}
+
+@keyframes shine{
+  0%{background-position:0%}
+  100%{background-position:300%}
+}
+
+.subtitle{
+  margin-top:20px;
+  font-size:1.3em;
+  color:white;
+}
+
+@media(max-width:600px){
+  .gold{font-size:2.4em;}
+  .title{font-size:2.1em;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay"></div>
+
+<div class="content">
+  <div class="title">🎉 Joyeux Anniversaire 17 ans 🎉</div>
+  <div class="gold">Zanzè Angeline</div>
+  <div class="subtitle">
+    Que cette nouvelle année soit remplie de bonheur ✨<br>
+    💖🎂🎉
+  </div>
+</div>
+
+</body>
+    </html>
